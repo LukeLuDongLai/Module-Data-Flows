@@ -70,3 +70,17 @@ let hogwarts = [
     occupation: "Teacher",
   },
 ];
+
+// Task1
+hogwarts
+  .filter(({ house }) => house === "Gryffindor")
+  .forEach(({ firstName, lastName }) => {
+    console.log(`${firstName} ${lastName}`);
+  });
+
+// Task2
+hogwarts
+  .filter(({ occupation, pet }) => occupation === "Teacher" && pet)
+  .forEach(({ firstName, lastName }) => {
+    console.log(`${firstName} ${lastName}`);
+  });
